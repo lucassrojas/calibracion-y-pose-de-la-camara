@@ -27,5 +27,5 @@ Implementación en Python de algoritmos para la calibración de cámaras y la es
 - `alc.py`: implementación de funciones y algoritmos numéricos auxiliares.
 - `calibracion_y_pose_de_la_camara.ipynb`: desarrollo y resolución de los ejercicios del trabajo práctico.
 
-## **Universidad de Buenos Aires (UBA)**  
+**Universidad de Buenos Aires (UBA)**  
 Licenciatura en Ciencias de Datos
