@@ -1,4 +1,4 @@
-# Trabajo Practico - Calibración y Pose de la Cámara
+# Trabajo Práctico - Calibración y Pose de la Cámara
 
 ## Descripción
 
@@ -9,13 +9,14 @@ Implementación en Python de algoritmos para la calibración de cámaras y la es
 - NumPy
 - Matplotlib
 - OpenCV
+- Jupyter Notebook
 
 ## Contenidos y métodos implementados
 
 - Factorizaciones matriciales: LU, LDV, Cholesky y QR.
 - Descomposición en valores singulares (SVD).
 - Método de la potencia y diagonalización.
-- Calibración de cámara 2D y 3D.
+- Calibración de cámaras 2D y 3D.
 - Transformaciones proyectivas y homografías.
 - Método DLT y método de Zhang.
 - Estimación de pose mediante el método POSIT.
