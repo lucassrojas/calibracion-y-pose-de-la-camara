@@ -3,7 +3,7 @@
 ## Descripción
 
 Implementación en Python de algoritmos para la calibración de cámaras y la estimación de sus poses, mediante métodos numéricos y herramientas de álgebra lineal.
-## Tecnologías utilizadas
+## Herramientas utilizadas
 
 - Python
 - NumPy
