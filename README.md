@@ -21,11 +21,18 @@ Implementación en Python de algoritmos para la calibración de cámaras y la es
 - Estimación de pose mediante el método POSIT.
 - Proyección de puntos y cálculo del error de reproyección.
 - Transformación de coordenadas y cálculo de velocidades a partir de fotogramas.
-
 ## Estructura del repositorio
 
 - `alc.py`: implementación de funciones y algoritmos numéricos auxiliares.
 - `calibracion_y_pose_de_la_camara.ipynb`: desarrollo y resolución de los ejercicios del trabajo práctico.
+
+
+## Autores
+
+- Lucas Rojas
+- Luciano Pedicone
+
+## Institución
 
 **Universidad de Buenos Aires (UBA)**  
 Licenciatura en Ciencias de Datos
