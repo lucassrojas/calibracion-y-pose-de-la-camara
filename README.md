@@ -8,7 +8,6 @@ Implementación en Python de algoritmos para la calibración de cámaras y la es
 - Python
 - NumPy
 - Matplotlib
-- OpenCV
 - Jupyter Notebook
 
 ## Contenidos y métodos implementados
